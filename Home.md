@@ -8,7 +8,7 @@ Welcome to the sock.lua wiki!
    * `Client:emit` is now `Client:send`
    * `Server:emitToAll` is now `Server:sendToAll`
    * `Server:emitToAllBut` is now `Server:sendToAllBut`
-* Added new 'Server:sendToPeer' function
+* Added new `Server:sendToPeer` function
 
 ## 0.1.0
 * Initial release
