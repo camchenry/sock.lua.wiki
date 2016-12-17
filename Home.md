@@ -4,6 +4,8 @@ Welcome to the sock.lua wiki!
 
 ## 0.2.0
 * Added custom serialization support
+   * Added [Client:setSerialization](http://camchenry.com/sock.lua/#Client:setSerialization)
+   * Added [Server:setSerialization](http://camchenry.com/sock.lua/#Server:setSerialization)
 * Changed all 'emit' functions to 'send'
    * `Client:emit` is now `Client:send`
    * `Server:emitToAll` is now `Server:sendToAll`
