@@ -2,7 +2,13 @@ Welcome to the sock.lua wiki!
 
 # Changelog
 
-## 0.2.0
+0.2.1
+-----
+
+* Fixed bitser not being required using relative locati
+
+0.2.0
+-----
 * Added custom serialization support
    * Added [Client:setSerialization](http://camchenry.com/sock.lua/#Client:setSerialization)
    * Added [Server:setSerialization](http://camchenry.com/sock.lua/#Server:setSerialization)
@@ -12,5 +18,6 @@ Welcome to the sock.lua wiki!
    * `Server:emitToAllBut` is now `Server:sendToAllBut`
 * Added new [Server:sendToPeer](http://camchenry.com/sock.lua/#Server:sendToPeer) function
 
-## 0.1.0
+0.1.0
+-----
 * Initial release
