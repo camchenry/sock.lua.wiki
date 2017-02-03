@@ -5,7 +5,7 @@ Welcome to the sock.lua wiki!
 0.2.1
 -----
 
-* Fixed bitser not being required using relative locati
+* Fixed bitser not being required using relative location
 
 0.2.0
 -----
